@@ -11,7 +11,7 @@
         android:id="@+id/tvGreeting"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hello UTM!"
+        android:text="Hello, CHEE JUN! Matric No: A25DW0612"
         android:textSize="24sp" />
 
     <Button
